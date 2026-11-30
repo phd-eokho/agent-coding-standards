@@ -1,6 +1,6 @@
 {
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
-  "name": "performance-agent-standards",
+  "name": "agent-coding-standards",
   "version": "__VERSION__",
-  "description": "Google Antigravity plugin enforcing performance-oriented coding standards, inline shell execution rules, and token-efficient HDMD writing guidelines."
+  "description": "Concise, performance-first coding standards, safety guard hooks, and review skills for Google Antigravity."
 }

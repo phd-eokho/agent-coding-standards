@@ -1,4 +1,4 @@
-# Performance Agent Standards Plugin
+# Agent Coding Standards
 
 Coding standards, safety guard hooks, and review skills for Google Antigravity (`agy`, primary target) and Claude Code.
 
@@ -16,7 +16,7 @@ Design invariants:
 ### Install
 
 ```bash
-curl -sSfL https://raw.githubusercontent.com/phd-eokho/performance-agent-standard/main/scripts/install.sh | bash
+curl -sSfL https://raw.githubusercontent.com/phd-eokho/agent-coding-standards/main/scripts/install.sh | bash
 ```
 
 - Installs for every detected agent; restrict with `--provider antigravity` or `--provider claude`.
@@ -24,8 +24,8 @@ curl -sSfL https://raw.githubusercontent.com/phd-eokho/performance-agent-standar
 
 | Agent | Mechanism | Location |
 |---|---|---|
-| agy | `agy plugin install` | `~/.gemini/config/plugins/performance-agent-standards/` |
-| Claude Code | local marketplace + `claude plugin install` | `~/.claude/plugins/performance-agent-standards/` (+ Claude's plugin cache) |
+| agy | `agy plugin install` | `~/.gemini/config/plugins/agent-coding-standards/` |
+| Claude Code | local marketplace + `claude plugin install` | `~/.claude/plugins/agent-coding-standards/` (+ Claude's plugin cache) |
 
 The installer also replaces `permissions.allow`, `ask`, and `deny` in `~/.gemini/antigravity-cli/settings.json` (agy) and `~/.claude/settings.json` (Claude Code, or `$CLAUDE_CONFIG_DIR/settings.json`) with the compiled policy. Other settings are kept, and the previous file is saved as `settings.json.<timestamp>.bak`. Override the targets with `AGY_SETTINGS` and `CLAUDE_SETTINGS`.
 
@@ -113,8 +113,8 @@ tests/eval/run.sh --baseline   # agy flash: pass rate with vs. without the plugi
 ### Package releases
 
 ```bash
-(cd dist/antigravity && zip -r ../../performance-agent-standards-antigravity.zip .)
-(cd dist/claude && zip -r ../../performance-agent-standards-claude.zip .)
+(cd dist/antigravity && zip -r ../../agent-coding-standards-antigravity.zip .)
+(cd dist/claude && zip -r ../../agent-coding-standards-claude.zip .)
 ```
 
 ### Local setup
