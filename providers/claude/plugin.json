@@ -1,10 +1,10 @@
 {
-  "name": "performance-agent-standards",
+  "name": "agent-coding-standards",
   "version": "__VERSION__",
-  "description": "Performance-oriented coding standards, safety guard hooks, and review skills.",
+  "description": "Concise, performance-first coding standards, safety guard hooks, and review skills for Claude Code.",
   "author": {
     "name": "DeokhoKim"
   },
-  "repository": "https://github.com/phd-eokho/performance-agent-standard",
+  "repository": "https://github.com/phd-eokho/agent-coding-standards",
   "license": "MIT"
 }

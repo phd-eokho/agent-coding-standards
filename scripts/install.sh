@@ -2,8 +2,8 @@
 # ---
 # purpose: Installs the plugin through each agent's own plugin manager, then replaces the agent's permission rules with the plugin's read-only policy.
 # ---
-#   antigravity: agy plugin install            → ~/.gemini/config/plugins/performance-agent-standards/
-#   claude:      local marketplace + install   → ~/.claude/plugins/performance-agent-standards/ (+ Claude's plugin cache)
+#   antigravity: agy plugin install            → ~/.gemini/config/plugins/agent-coding-standards/
+#   claude:      local marketplace + install   → ~/.claude/plugins/agent-coding-standards/ (+ Claude's plugin cache)
 # settings.json: permissions.allow/ask/deny are replaced (other keys kept, previous file backed up next to it).
 # Global CLAUDE.md, GEMINI.md, rules/, and skills/ are never modified.
 
@@ -23,8 +23,8 @@ log_error() {
   printf "%b[ERROR]%b %s\n" "$red" "$NC" "$1" >&2
 }
 
-PLUGIN_NAME="performance-agent-standards"
-REPO_SLUG=${REPO_SLUG:-"phd-eokho/performance-agent-standard"}
+PLUGIN_NAME="agent-coding-standards"
+REPO_SLUG=${REPO_SLUG:-"phd-eokho/agent-coding-standards"}
 PROVIDER=${PROVIDER:-auto}
 SOURCE_DIR=${SOURCE_DIR:-}
 CLAUDE_MARKETPLACE_DIR=${CLAUDE_MARKETPLACE_DIR:-"$HOME/.claude/plugins/${PLUGIN_NAME}"}

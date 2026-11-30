@@ -23,7 +23,7 @@ log_error() {
 }
 
 ROOT=$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)
-PLUGIN_NAME="performance-agent-standards"
+PLUGIN_NAME="agent-coding-standards"
 MODEL=${MODEL:-gemini-3.8-flash-low}
 RUNS=${RUNS:-3}
 CASE_GLOB=${CASE_GLOB:-*}

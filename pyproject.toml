@@ -1,5 +1,5 @@
 [project]
-name = "performance-agent-standards"
+name = "agent-coding-standards"
 version = "0.0.1"
 description = "Google Antigravity (agy) and Claude Code coding standards plugin"
 readme = "README.md"

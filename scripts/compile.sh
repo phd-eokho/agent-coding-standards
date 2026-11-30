@@ -21,7 +21,7 @@ log_error() {
 
 BASE_DIR=${BASE_DIR:-"$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"}
 DIST_DIR=${DIST_DIR:-"${BASE_DIR}/dist"}
-PLUGIN_NAME="performance-agent-standards"
+PLUGIN_NAME="agent-coding-standards"
 SHARED_DIR="${BASE_DIR}/providers/shared"
 
 VERSION=$(sed -n 's/^version = "\(.*\)"/\1/p' "${BASE_DIR}/pyproject.toml")
