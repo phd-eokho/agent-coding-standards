@@ -22,6 +22,11 @@
 - Structure parallel work as one-way pipelines connected by channels or pipes; share memory by communicating.
 - Where shared state is unavoidable, use atomics with explicit memory ordering instead of ad-hoc locks.
 
+## Testing
+- Partition tests into disjoint domains (invariants, boundaries, error paths, state transitions) for full coverage in minimal test count.
+- Express behavior as properties (round-trip, idempotence, invariants, oracle); use the project's PBT library or parameterized/table-driven tests on the existing framework.
+- Ground expected behavior and edge cases for external APIs, protocols, or specs in primary sources.
+
 ## Comments
 - Comment only the non-obvious why: limits, unhandled edge cases, trade-offs, hardware caveats. Never restate the code; no vanity tags.
 - Accepted constraint: `NOTE: <limit or trade-off>. Action: <when it matters>.` Deferred work: `TODO: <shortcut>. Upgrade when <trigger>.` No TODO without a trigger.
