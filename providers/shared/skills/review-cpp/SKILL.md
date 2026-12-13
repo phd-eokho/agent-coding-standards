@@ -9,7 +9,7 @@ Arguments: `[target]` (optional) is a file, directory, or git diff range; defaul
 2. Resolve targets from `[target]` (or uncommitted git changes) and keep only `*.cpp`, `*.cc`, `*.cxx`, `*.hpp`, `*.h`, `*.hxx` files.
 3. Verify in two disjoint passes:
    - **Structural**: conformance to the standards below.
-   - **Semantic**: behavior, invariants, edge cases, and test coverage verified against primary sources (callers/callees, project specs, or web search for external contracts).
+   - **Semantic**: behavior, invariants, edge cases, and whether tests independently prove the spec, verified against primary sources (callers/callees, project specs, or web search for external contracts).
 4. Report:
    1. **Summary**: overall conformance and the C++ standard used.
    2. **Violations**: each with `path:line`, the violated standard or semantic defect, and why it matters here.
